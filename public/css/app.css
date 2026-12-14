@@ -119,3 +119,25 @@ td {
 .inline-form {
     display: inline;
 }
+
+.search-box {
+    margin-top: 16px;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 400px;
+    padding: 6px;
+}
+
+#student-pagination {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

@@ -9,9 +9,31 @@ use Illuminate\Support\Facades\Gate;
 
 class CourseController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
-        return view('course.list', ['courses' => Course::all()]);
+        return view('course.list', [
+            'courses' => $this->visibleCourses($request)->latest()->get(),
+        ]);
+    }
+
+    public function search(Request $request)
+    {
+        $search = $request->string('search')->trim()->toString();
+
+        $courses = $this->visibleCourses($request)
+            ->when($search !== '', fn ($query) => $query->where('name', 'like', "%{$search}%"))
+            ->latest()
+            ->get();
+
+        return response()->json($courses);
+    }
+
+    // Admins see every course, other users only their own.
+    private function visibleCourses(Request $request)
+    {
+        return $request->user()->role === 'admin'
+            ? Course::query()
+            : Course::whereBelongsTo($request->user());
     }
 
     public function create()

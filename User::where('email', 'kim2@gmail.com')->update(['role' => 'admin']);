@@ -1,0 +1,44 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8166
+    [34mall[39m: [
+      [34;4mApp\Models\User[39;24m {#8167
+        [34mname[39m: [32m"[39m[32mJesang Iwahang[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mjesang123@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8168
+        [34mname[39m: [32m"[39m[32mJesang Limbu[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mjesanglimbu@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8169
+        [34mname[39m: [32m"[39m[32malexis tail[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32malexis123@example.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8170
+        [34mname[39m: [32m"[39m[32mRusma Rai[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mrusma@gmail.coom[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8171
+        [34mname[39m: [32m"[39m[32mAlex Smith[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32malex@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8172
+        [34mname[39m: [32m"[39m[32mJennie Kim[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mkim@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8173
+        [34mname[39m: [32m"[39m[32mRose Kim[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mrose@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32madmin[39m[32m"[39m,
+      },
+      [34;4mApp\Models\User[39;24m {#8174
+        [34mname[39m: [32m"[39m[32msecondkim@gmail.com[39m[32m"[39m,
+        [34memail[39m: [32m"[39m[32mkim2@gmail.com[39m[32m"[39m,
+        [34mrole[39m: [32m"[39m[32muser[39m[32m"[39m,
+      },
+    ],
+  }
